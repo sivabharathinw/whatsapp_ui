@@ -2,12 +2,12 @@ import 'package:flutter/material.dart';
 
 class MyAppBar extends StatelessWidget {
   final String title;
-  final List<Widget> actions;
+  final List<Widget> action;
 
   const MyAppBar({
     super.key,
     required this.title,
-    required this.actions,
+    required this.action,
   });
 
   @override
@@ -16,7 +16,7 @@ class MyAppBar extends StatelessWidget {
       children: [
         Text(title),
         const Spacer(),
-        ...actions,
+        ...action,
       ],
     );
   }
